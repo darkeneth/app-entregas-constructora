@@ -1,20 +1,20 @@
 {
   "name": "sync — Control de Entregas",
   "short_name": "sync",
-  "start_url": "./",
-  "scope": "./",
+  "start_url": ".",
+  "scope": ".",
   "display": "standalone",
   "background_color": "#F5F3EE",
   "theme_color": "#000000",
   "icons": [
     {
-      "src": "icono-sync.png",
+      "src": "icono-final.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icono-sync.png",
+      "src": "icono-final.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
