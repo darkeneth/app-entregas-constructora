@@ -8,16 +8,16 @@
   "theme_color": "#000000",
   "icons": [
     {
-      "src": "logo-s.jpg",
+      "src": "icono-sync.png",
       "sizes": "192x192",
-      "type": "image/jpeg",
-      "purpose": "any maskable"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
-      "src": "logo-s.jpg",
+      "src": "icono-sync.png",
       "sizes": "512x512",
-      "type": "image/jpeg",
-      "purpose": "any maskable"
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
 }
